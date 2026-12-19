@@ -1,7 +1,8 @@
 # Skyborn: Island Courier
 
-[![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounties/best-flight-game-20261219-1200)
-[![make.fun rank](https://make.fun/badge/best-flight-game-20261219-1200/mkini5700-lang/skyborn-flight-game/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/mkini5700-lang/skyborn-flight-game/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/mkini5700-lang/skyborn-flight-game/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 
 A complete flight game in the browser: you fly the Skyborn courier plane
 over a faceted island archipelago — home island with its runway and harbour
