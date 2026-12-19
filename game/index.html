@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyborn: Island Courier - a flight game</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a1626; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Skyborn Island Courier flight game: fly a courier plane over islands, thread glowing rings, deliver cargo and land on the runway"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script src="./js/world-terrain.js"></script>
+<script src="./js/flight-physics.js"></script>
+<script src="./js/missions.js"></script>
+<script src="./js/controls-input.js"></script>
+<script src="./js/procedural-audio.js"></script>
+<script src="./js/terrain-renderer.js"></script>
+<script src="./js/aircraft-model.js"></script>
+<script src="./js/hud-instruments.js"></script>
+<script src="./js/main-loop.js"></script>
+</body>
+</html>
